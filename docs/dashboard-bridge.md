@@ -17,10 +17,10 @@ Run the FastAPI service on a public HTTPS URL and give it a persistent volume fo
 
 - FastAPI: `ALLOWED_CHANNEL_IDS=<channel id>`,
   `GOAL_REFEREE_INGEST_TOKEN=<long random secret>`, and
-  `DASHBOARD_CORS_ORIGINS=https://discord-goal-referee-0812.sanghyun1343590633.chatgpt.site`
+  `DASHBOARD_CORS_ORIGINS=https://<대시보드 배포 주소>`
 - Discord bot: `GOAL_REFEREE_API_URL=https://<your-api-host>`,
   `GOAL_REFEREE_INGEST_TOKEN=<the same secret>`, and
-  `GOAL_REFEREE_DASHBOARD_URL=https://discord-goal-referee-0812.sanghyun1343590633.chatgpt.site/`
+  `GOAL_REFEREE_DASHBOARD_URL=https://<대시보드 배포 주소>`
 - Site build environment:
   `NEXT_PUBLIC_GOAL_REFEREE_API_URL=https://<your-api-host>`
 

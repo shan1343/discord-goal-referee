@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/shan1343/0812-discord-goal-referee/eval/goldset.schema.json",
+  "$id": "https://github.com/shan1343/discord-goal-referee/eval/goldset.schema.json",
   "title": "Discord Goal Referee v3 C goldset",
   "type": "object",
   "additionalProperties": false,

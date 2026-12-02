@@ -94,7 +94,7 @@ Developer Portal의 `Installation`에서 서버 설치(`Guild Install`)를 설�
 PowerShell에서 이 폴더로 이동합니다.
 
 ```powershell
-cd C:\Users\LG\Desktop\openai\team-readiness\discord-bot
+cd discord-bot
 npm install
 Copy-Item .env.example .env
 notepad .env

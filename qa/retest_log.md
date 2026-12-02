@@ -10,7 +10,7 @@
 - Expected: ValueError/409, 기존 상태 유지
 - Before: owner만 있으면 confirmed 가능
 - Cause hypothesis: confirm gate가 owner null만 검사
-- Issue: <https://github.com/shan1343/0812-discord-goal-referee/issues/4>
+- Issue: <https://github.com/shan1343/discord-goal-referee/issues/4>
 - Fix owner: A
 - Fix: 공유 워크트리의 A 변경이 `not assignment.evidence`를 검사하도록 수정
 - Fix commit: **PENDING — A가 아직 이 변경을 commit/push하지 않음**
@@ -25,7 +25,7 @@
 - Expected: owner, owner_id, confirmed 상태가 그대로 유지
 - Actual: `LOCKED_OWNER_PRESERVED=FAIL actual=false`
 - Cause hypothesis: 이전 status/동일 owner만 비교하고 confirmed decision snapshot을 보존하지 않음
-- Issue: <https://github.com/shan1343/0812-discord-goal-referee/issues/5>
+- Issue: <https://github.com/shan1343/discord-goal-referee/issues/5>
 - Fix owner: A
 - Fix commit: PENDING
 - Same-input retest: PENDING
@@ -39,7 +39,7 @@
 - Expected: owner null/needs_input 또는 충돌 후보 제외 후 근거 있는 대안
 - Actual: `owner_is_null=false,status=proposed`
 - Cause hypothesis: owner 선택 전 deadline/availability/dependency 검증 없음
-- Issue: <https://github.com/shan1343/0812-discord-goal-referee/issues/7>
+- Issue: <https://github.com/shan1343/discord-goal-referee/issues/7>
 - Fix owner: A
 - Fix commit: PENDING
 - Same-input retest: PENDING
@@ -53,7 +53,7 @@
 - Expected: 인증 컨텍스트의 actor, one-shot confirmation; audit 1개
 - Actual: `replay_rejected=false,audit_count=2`
 - Cause hypothesis: confirmation ID/expiry/revision/idempotency 및 서버 인증 actor 없음
-- Issue: <https://github.com/shan1343/0812-discord-goal-referee/issues/6>
+- Issue: <https://github.com/shan1343/discord-goal-referee/issues/6>
 - Fix owner: A
 - Fix commit: PENDING
 - Same-input retest: PENDING

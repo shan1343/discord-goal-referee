@@ -4,8 +4,8 @@
 
 | 항목 | 링크 | 확인 결과 | 확인 시각/방법 | 증명 범위 |
 |---|---|---|---|---|
-| GitHub 메인 저장소 | https://github.com/shan1343/0812-discord-goal-referee | VERIFIED | 2026-08-12, `git fetch origin` | 제출 대상 저장소 식별 |
-| main 초기 commit | https://github.com/shan1343/0812-discord-goal-referee/commit/5938b3206cb8ee3fa32cb0fe91c38c34ed60a178 | VERIFIED | 2026-08-12, `git show origin/main` | main에 README/.gitignore만 있음을 확인 |
+| GitHub 메인 저장소 | https://github.com/shan1343/discord-goal-referee | VERIFIED | 2026-08-12, `git fetch origin` | 제출 대상 저장소 식별 |
+| main 초기 commit | https://github.com/shan1343/discord-goal-referee/commit/5938b3206cb8ee3fa32cb0fe91c38c34ed60a178 | VERIFIED | 2026-08-12, `git show origin/main` | main에 README/.gitignore만 있음을 확인 |
 | GitHub Issue | PENDING | NOT VERIFIED | PENDING | 사용자 피드백 반영 |
 | HTTPS 배포 | PENDING | NOT VERIFIED | PENDING | Gate 1/7 |
 | Discord 데모 메시지 | PENDING | NOT VERIFIED | PENDING | seed/assign/reassign/progress/files |

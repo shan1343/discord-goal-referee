@@ -44,15 +44,15 @@
 - Input: `qa/runtime_red_team_probe.py`
 - Result: 1 behavioral PASS, 3 FAIL
 - PASS: evidence 없는 confirm 거부 — Issue #4, A fix commit 대기
-- FAIL: human-locked owner 미보존 — <https://github.com/shan1343/0812-discord-goal-referee/issues/5>
-- FAIL: deadline 충돌 owner 유지 — <https://github.com/shan1343/0812-discord-goal-referee/issues/7>
-- FAIL: confirm replay/audit 중복 — <https://github.com/shan1343/0812-discord-goal-referee/issues/6>
+- FAIL: human-locked owner 미보존 — <https://github.com/shan1343/discord-goal-referee/issues/5>
+- FAIL: deadline 충돌 owner 유지 — <https://github.com/shan1343/discord-goal-referee/issues/7>
+- FAIL: confirm replay/audit 중복 — <https://github.com/shan1343/discord-goal-referee/issues/6>
 - Exact output: `qa/test_matrix.md` 최신 실행 출력 참조
 
 ## C-EVID-007 — GitHub 작업 흐름
 
 - Branch: `agent/role-c-qa-security`
-- Draft PR: <https://github.com/shan1343/0812-discord-goal-referee/pull/3>
+- Draft PR: <https://github.com/shan1343/discord-goal-referee/pull/3>
 - C가 GitHub 연동으로 Issue #4, #5, #6, #7을 생성하고 #4의 같은 입력 retest 상태를 갱신했다.
 - Open runtime FAIL은 A가 수정 commit을 push한 뒤 C가 같은 probe로 재시험한다.
 
