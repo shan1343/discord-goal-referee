@@ -6,6 +6,7 @@ copyFileSync(".openai/hosting.json", "dist/.openai/hosting.json");
 
 const apiBaseUrl = String(process.env.NEXT_PUBLIC_API_BASE_URL || "").replace(/\/$/, "");
 const html = readFileSync("sites/index.html", "utf8")
+  .replace('<script src="demo.js"></script>', () => "<script>" + readFileSync("sites/demo.js", "utf8").replace(/<\/script/gi, "<\\/script") + "</script>")
   .replace("__API_BASE_URL__", JSON.stringify(apiBaseUrl));
 
 const worker = `
