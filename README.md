@@ -34,7 +34,7 @@ SNU × OpenAI AI Summer Camp(2026.08) 하루 해커톤에서 팀원들이 따로
 - `sites/`: GitHub Pages로 여는 예시 데이터 데모
 - `discord-progress-bot/`: 현재 main의 진행률·역할 제안 봇
 - `discord-bot/`: 프로젝트·작업·증거·파일·Goal Referee 통합 봇
-- `fixtures/`, `eval/`, `qa/`, `tests/`: 고정 시나리오와 QA·보안 검증
+- `fixtures/`, `eval/`, `qa/`, `tests/`: 고정 시나리오와 QA·보안 테스트
 
 ## API 실행
 
