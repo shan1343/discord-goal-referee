@@ -69,7 +69,7 @@ npm --prefix discord-bot start
 
 봇 명령(`/project`, `/task`, `/assign`)과 메시지 우클릭 `근거로 추가` 사용 순서는 [discord-bot/README.md](discord-bot/README.md)에 있습니다. Discord 입력 계약은 [docs/DISCORD_INPUT.md](docs/DISCORD_INPUT.md)를 참고하세요.
 
-## 검증
+## 테스트
 
 ```powershell
 pytest -q
